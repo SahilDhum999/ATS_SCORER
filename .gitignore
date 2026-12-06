@@ -1,0 +1,44 @@
+# Virtual environments (This will fix the 1,447 files issue)
+venv/
+.venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment variables & secrets (API keys, passwords)
+.env
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Datasets (add other formats if you use them)
+*.csv
+*.parquet
+*.json
+*.zip
+
+# Logs & tracking
+*.log
+wandb/
+mlruns/
+
+# ML models & weights
+*.safetensors
+*.pkl
+*.pt
+*.pth
+*.h5
+*.onnx
+*.bin
